@@ -1,5 +1,4 @@
-# Welcome to the STRONGR wiki!
-***
+**Welcome to the STRONGR wiki!**
 > This project is being created as part of a University project. The plan is to continue on with the development of the application after completion of the University Module and continue to implement the features I would like to have. The plan is to make the best Coaching and Workout Planning Mobile Application currently available.
 
 ## Feature Roadmap
